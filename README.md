@@ -1,4 +1,4 @@
-# ![Awesome Vibe Motion](assets/awesome-vibe-motion.webp)
+# ![Awesome Vibe Motion · 一统手摇纸偶放映机](assets/paper-projector.webp)
 
 用 AI 和代码做动效的开源项目精选。每个项目都附有成片、源码或入门示例，方便你看过效果再选工具。
 
